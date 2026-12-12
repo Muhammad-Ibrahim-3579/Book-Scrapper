@@ -1,0 +1,6 @@
+PyQt6
+requests
+beautifulsoup4
+# optional - only for scraper_selenium.py (needs Chrome installed):
+# selenium
+# pandas
